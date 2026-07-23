@@ -1,0 +1,17 @@
+@keyframes dodge-shake {
+  0%, 100% {
+    transform: translateX(0) rotate(0);
+  }
+
+  25% {
+    transform: translateX(-6px) rotate(-3deg);
+  }
+
+  50% {
+    transform: translateX(6px) rotate(3deg);
+  }
+
+  75% {
+    transform: translateX(-4px) rotate(-2deg);
+  }
+}
